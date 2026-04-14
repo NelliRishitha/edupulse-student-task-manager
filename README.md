@@ -211,12 +211,6 @@ Backend: http://localhost:5000
 
 ---
 
-## License
-
-This project is intended for educational purposes.
-
----
-
 ## Author
 
 Nelli Rishitha
