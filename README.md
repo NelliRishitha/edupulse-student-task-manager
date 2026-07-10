@@ -132,7 +132,7 @@ project-root/
 ### Clone the repository
 
 ```
-git clone https://github.com/NelliRishitha/edupulse-student-task-manager.git.git
+git clone https://github.com/NelliRishitha/edupulse-student-task-manager.git
 cd edupulse-student-task-manager
 ```
 
